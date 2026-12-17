@@ -49,7 +49,7 @@ The team reported noticeable cooling through touch-based observation, improved c
 
 Rakshita, Shreya and Shrinidhi A J — Department of Electrical and Electronics Engineering, Vidyavardhaka College of Engineering, Mysuru (2025–26).
 
-Developed under the guidance of Prof. Mohamed Jalaluddin (as named in the project presentation).
+Developed under the guidance of Prof. Mohamed Jalaluddin.
 
 ## Repository contents
 
